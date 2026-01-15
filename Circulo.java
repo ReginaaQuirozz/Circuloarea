@@ -5,6 +5,7 @@ public class Circulo {
         Scanner entrada = new Scanner(System.in);
         System.out.print("Ingresa la longitud de tu radio");
         double radio = entrada.nextDouble();
+        double area = PI*radio*radio;
         
     }
 
