@@ -6,11 +6,12 @@ public class Circulo {
         System.out.print("Ingresa la longitud de tu radio");
         double radio = entrada.nextDouble();
         double area = PI*radio*radio;
-        
+        System.out.println("El area del circulo es "+area);
+        entrada.close();
     }
 
         
     }
  
     
-}
+
